@@ -1,8 +1,8 @@
 <p align="center"><img src="/img/logo.png" width="500"></p>
 
-**SPOOKY** is a minimal yet expressive ZSH theme, designed for developers and system administrators who want useful context and clean visuals – with a dash of Dracula vibes 🧛‍♂️.
+**SPOOKY** is a minimal yet expressive [ZSH](https://www.zsh.org)/[ohmyzsh](https://ohmyz.sh) theme, designed for developers and system administrators who want useful context and clean visuals – with a dash of Dracula vibes 🦇.
 
-<center>Created by [0x17](https://corteximplant.com/@0x17) / [nerdbude.com](https://nerdbude.com)</center>
+<center>Created by <a href="https://corteximplant.com/@0x17">0x17</a> / <a href="https://nerdbude.com">$NB</a></center>
 
 ---
 
@@ -65,7 +65,7 @@ let
     owner = "nerdbude";
     repo = "spooky";
     rev = "main";
-    sha256 = "DF9eysodZyW0cdscvPXoakxNJrkUa/F0MT8b3X/O740=";
+    sha256 = "DF9eysodZyW0cdscvPXoakxNJrkUa/F0MT8b3X/O740="; #check the right hash here
   };
 ```
 Then ZSH needs to know that it should use the wonderful SPOOKY. This works within `programs.zsh`:

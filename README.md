@@ -45,7 +45,7 @@ cp spooky.zsh-theme ~/.zsh/themes/
 
 add to `.zshrc`:
 ```zsh
-source ~/.zsh/themes/spooky.zsh-themes/
+source ~/.zsh/themes/spooky.zsh-theme
 ```
 
 Or, if using a ZSH framework (like Oh My Zsh), place the file into the appropriate custom theme directory and se

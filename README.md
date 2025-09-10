@@ -1,28 +1,27 @@
 <p align="center"><img src="/img/logo.png" width="200"></p>
-<p align="center">A ZSH theme based on Dracula</p>
 
 **SPOOKY** is a minimal yet expressive ZSH theme, designed for developers and system administrators who want useful context and clean visuals – with a dash of Dracula vibes 🧛‍♂️.
 
-Created by [0x17](https://corteximplant.com/@0x17) / [nerdbude.com](https://nerdbude.com)
+<center>Created by [0x17](https://corteximplant.com/@0x17) / [nerdbude.com](https://nerdbude.com)</center>
 
 ---
 
 ## ✨ Features
 
--  **Root-aware prompt icon**  
+- **Root-aware prompt icon**  
   → Red icon when logged in as `root`, purple otherwise
-- 📂 **Directory only** prompt  
+- **Directory only** prompt  
   → Only the current folder name, not the full path
--  **Git branch display**  
+- **Git branch display**  
   → Shows current branch name and status:
-  - `` → Clean working tree  
-  - `` → Uncommitted changes
-- ▲ **SSH indicator**  
+  -  → Clean working tree  
+  -  → Uncommitted changes
+-  **SSH indicator**  
   → Shows remote hostname if connected via SSH
-- 🕒 **Time** in the right prompt
-- 🎨 **Dracula-inspired color scheme**
-- 🧠 Clean, modular ZSH scripting
-- 💡 Works beautifully with Nerd Fonts
+- **Time** in the right prompt
+- **Dracula-inspired color scheme**
+- Clean, modular ZSH scripting
+- Works beautifully with Nerd Fonts
 
 ---
 
@@ -32,7 +31,7 @@ Created by [0x17](https://corteximplant.com/@0x17) / [nerdbude.com](https://nerd
 ## 🧱 Requirements
 
 - ZSH
-- Nerd Fonts
+- Nerd Fonts/Icons
 - Git
 - Dracula theme
 
@@ -58,3 +57,4 @@ ZSH_THEME="spooky"
 Restart your terminal or source your `.zshrc`.
 
 ### NixOS
+

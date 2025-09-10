@@ -1,4 +1,4 @@
-<p align="center"><img src="/img/logo.png" width="200"></p>
+<p align="center"><img src="/img/logo.png" width="500"></p>
 
 **SPOOKY** is a minimal yet expressive ZSH theme, designed for developers and system administrators who want useful context and clean visuals – with a dash of Dracula vibes 🧛‍♂️.
 
@@ -26,7 +26,7 @@
 ---
 
 ## 📸 Preview
-<p align="center"><img src="/img/prompts.png" width="300"></p>
+<p align="center"><img src="/img/prompts.png" width="500"></p>
 
 ## 🧱 Requirements
 
@@ -57,4 +57,28 @@ ZSH_THEME="spooky"
 Restart your terminal or source your `.zshrc`.
 
 ### NixOS
+If you're using nixos and configuring zsh with `programs.zsh = {}`, you can create a derivative for spooky as follows:
 
+```nix
+let
+  spookyTheme = pkgs.fetchFromGitHub {
+    owner = "nerdbude";
+    repo = "spooky";
+    rev = "main";
+    sha256 = "DF9eysodZyW0cdscvPXoakxNJrkUa/F0MT8b3X/O740=";
+  };
+```
+Then ZSH needs to know that it should use the wonderful SPOOKY. This works within `programs.zsh`:
+
+```nix
+programs.zsh = {
+        enable = true;
+        ohMyZsh = {
+          enable = true;
+          custom = "${spookyTheme}";
+		  theme = "spooky";
+		  };
+	};
+```
+
+Then the obligatory `nixos-rebuild switch` and SPOOKY lives in your terminal.
